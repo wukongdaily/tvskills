@@ -8,7 +8,7 @@
 
 帮我用 cleanyourtv 项目改造我的 Fire TV Stick 4K Max（2代）。按顺序做，每完成一步给一张电视截图，最后列「改了什么、怎么还原」：
 
-1、克隆并学习 https://github.com/Gathin23/cleanyourtv ，重点读 PROMPT.md 和 examples/amazon-fire-tv-stick-4k-max-2023/ 清单的头注。全程只用项目里的 Python 版 adb（tools/tv.py），不要用电脑二进制 adb。
+1、克隆并学习 https://github.com/Gathin23/cleanyourtv ，重点读 PROMPT.md 和 examples/amazon-fire-tv-stick-4k-max-2023/ 清单的头注。全程只用项目里的 Python 版 adb（tools/tv.py），不要用电脑二进制 adb。AI Agent要用本机环境运行，不要用沙盒环境，因为沙盒环境是隔离的，不是局域网，不能用ADB。
 
 2、前置：盒子已开 ADB 调试，和电脑同一网络，IP 是 <换成你盒子的IP>。首次连接电视会弹授权框，我会点「允许」。构建桌面需要 JDK 17 和 Android SDK 34，缺什么你自己装或走仓库的 Docker 构建。
 
